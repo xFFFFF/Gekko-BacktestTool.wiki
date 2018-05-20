@@ -12,3 +12,8 @@ config.sqlite = {
 }
 ```
 For Binance exchange instance will use database file: `gekko/DUPA/binance_6.9.db`
+
+## Error: `TULIP indicators could not be loaded`
+This error comes from gekko. You haven't installed optional modules. To install use command: `npm install tulind talib`. If you do not want to install these modules you can get rid of this error commenting on the following two lines in file: `gekko/plugins/tradingAdvisor/baseTradingMethod.js`
+1. `log.warn('TALIB indicators could not be loaded, they will be unavailable.');`
+2. `log.warn('TULIP indicators could not be loaded, they will be unavailable.');`
