@@ -17,3 +17,6 @@ For Binance exchange instance will use database file: `gekko/DUPA/binance_6.9.db
 This error comes from gekko. You haven't installed optional modules. To install use command: `npm install tulind talib`. If you do not want to install these modules you can get rid of this error commenting on the following two lines in file: `gekko/plugins/tradingAdvisor/baseTradingMethod.js`
 1. `log.warn('TALIB indicators could not be loaded, they will be unavailable.');`
 2. `log.warn('TULIP indicators could not be loaded, they will be unavailable.');`
+
+## Error: `Failed to load indicator STC`
+This error comes from the gekko. It means that the STC indicator can not be loaded due to an error in indicator source code. You can try to fix the indicator code in the file `gekko/strategies/indicators/STC.js` or remove it from this folder, and the error will not appear.
