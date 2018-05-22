@@ -20,3 +20,6 @@ This error comes from gekko. You haven't installed optional modules. To install 
 
 ## Error: `Failed to load indicator STC`
 This error comes from the gekko. It means that the STC indicator can not be loaded due to an error in indicator source code. You can try to fix the indicator code in the file `gekko/strategies/indicators/STC.js` or remove it from this folder, and the error will not appear.
+
+## Different backtests results than in Gekko UI
+The settings for fee, slippage, currency and asset amount have different values than those you use in the UI. You can change them in the file backtest-config.pl or `gekko/config/plugins/paperTrader.toml`.
