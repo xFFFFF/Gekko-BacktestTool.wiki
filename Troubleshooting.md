@@ -25,4 +25,5 @@ This error comes from the gekko. It means that the STC indicator can not be load
 The settings for fee, slippage, currency and asset amount have different values than those you use in the UI. You can change them in the file backtest-config.pl or `gekko/config/plugins/paperTrader.toml`.
 
 ## Error: Deprecation warning: value provided is not in a recognized RFC2822 or ISO format. moment construction falls back to js Date(), which is not reliable across all browsers and versions. Non RFC2822/ISO date formats are discouraged and will be removed in an upcoming major release. 
+
 Use YYYY-MM-DD date format, ex: 2018-02-20
